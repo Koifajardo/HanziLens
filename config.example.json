@@ -1,0 +1,20 @@
+{
+  "deepseek": {
+    "apiKey": "sk-TU_DEEPSEEK_API_KEY",
+    "baseUrl": "https://api.deepseek.com/v1/",
+    "model": "deepseek-chat"
+  },
+  "tencent": {
+    "secretId": "TU_SECRET_ID",
+    "secretKey": "TU_SECRET_KEY",
+    "region": "ap-singapore",
+    "useIntlEndpoint": false,
+    "voiceType": 101027,
+    "modelType": 1,
+    "codec": "mp3",
+    "speed": 0,
+    "volume": 0,
+    "sampleRate": 16000
+  },
+  "port": 3000
+}

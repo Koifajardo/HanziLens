@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HanziLens · Chino palabra por palabra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>HanziLens</h1>
+      <p class="subtitle">Explicación palabra por palabra con pinyin, traducción y audio</p>
+    </header>
+
+    <section class="card">
+      <div class="mode-switch" role="tablist">
+        <button class="mode-btn active" data-mode="zh" type="button">
+          Frase en chino
+          <span>Escribo en chino</span>
+        </button>
+        <button class="mode-btn" data-mode="es" type="button">
+          Frase en español
+          <span>Se traduce al chino</span>
+        </button>
+      </div>
+
+      <label class="field-label" for="input-text" id="input-label">Frase en chino</label>
+      <textarea id="input-text" rows="3" placeholder="你好，我叫 María"></textarea>
+
+      <div class="controls">
+        <label class="voice-picker">
+          Voz
+          <select id="voice-select"></select>
+        </label>
+        <label class="speed-picker" for="speed-range">
+          Velocidad <span id="speed-value">1.0×</span>
+          <input type="range" id="speed-range" min="0.5" max="2" step="0.1" value="1" />
+        </label>
+        <button id="analyze-btn" class="primary" type="button">Analizar</button>
+      </div>
+    </section>
+
+    <section id="status" class="status hidden"></section>
+
+    <section id="result" class="card hidden">
+      <div class="phrase-head">
+        <div>
+          <div class="hanzi" id="result-hanzi"></div>
+          <div class="pinyin" id="result-pinyin"></div>
+          <div class="translation" id="result-translation"></div>
+        </div>
+        <button id="play-phrase" class="play-btn big" type="button" title="Escuchar la frase completa">▶</button>
+      </div>
+
+      <h2 class="words-title">Desglose palabra por palabra</h2>
+      <table class="words">
+        <thead>
+          <tr>
+            <th>Caracteres</th>
+            <th>Pinyin</th>
+            <th>Significado</th>
+            <th>Audio</th>
+          </tr>
+        </thead>
+        <tbody id="words-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

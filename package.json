@@ -1,0 +1,17 @@
+{
+  "name": "hanzi-lens",
+  "version": "1.0.0",
+  "description": "Explicación de frases en chino palabra por palabra con pinyin, traducción al español y audio (DeepSeek + Tencent TTS)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

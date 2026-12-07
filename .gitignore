@@ -1,0 +1,7 @@
+node_modules/
+audio/
+config.json
+.env
+*.log
+*.tar.gz
+.DS_Store
